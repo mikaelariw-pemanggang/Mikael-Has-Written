@@ -1,0 +1,19 @@
+# As Mikael has Written — Interactive Book Portfolio
+
+An interactive hardcover book portfolio website presenting the Curriculum Vitae of **Mikael Ari Wibisono** (Professional Translator, English Language Educator, and Research Specialist).
+
+## Features
+- **Interactive Book Cover:** Titled *"As Mikael has Written"* featuring the CV portrait and an **Open the Book** button.
+- **Table of Contents (Page 1):** Direct clickable navigation to all 5 sections:
+  1. **Personal Profile** (merged Personal Information & Professional Profile)
+  2. **Education**
+  3. **Professional Expertise**
+  4. **Translations Specialties**
+  5. **Core area of expertise**
+- **Interactive Subsections:** Each chapter opens to reveal clickable subsections, tabs, keyboard navigation (`←` / `→` to flip pages, `Esc` for Table of Contents), and responsive single-page layout on mobile devices.
+
+## Setup for GitHub Pages
+1. Create a folder named `assets/` in the root of your repository.
+2. Crop the formal portrait photo from Page 1 of the CV PDF and save it as `assets/mikael-portrait.jpg`.
+3. Push all files (`index.html`, `css/`, `js/`, `assets/`, `README.md`) to your GitHub repository.
+4. Go to **Repository Settings → Pages → Source: Deploy from a branch (`main` / `/root`)**.

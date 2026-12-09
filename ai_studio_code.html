@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>As Mikael has Written — Portfolio of Mikael Ari Wibisono</title>
+  <meta
+    name="description"
+    content="Interactive book portfolio and Curriculum Vitae of Mikael Ari Wibisono — Professional Translator, English Language Educator, and Research Specialist."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="desk-backdrop" aria-hidden="true"></div>
+
+  <main class="stage">
+    <!-- Top Controls (visible when book is open) -->
+    <header class="book-toolbar" id="bookToolbar" hidden>
+      <div class="toolbar-brand">
+        <span class="toolbar-title">As Mikael has Written</span>
+        <span class="toolbar-chapter" id="toolbarChapter">Table of Contents</span>
+      </div>
+      <div class="toolbar-actions">
+        <button type="button" class="tool-btn" id="btnToc" title="Return to Table of Contents">
+          Table of Contents
+        </button>
+        <button type="button" class="tool-btn tool-btn--ghost" id="btnCloseBook" title="Close Book">
+          Close Cover
+        </button>
+      </div>
+    </header>
+
+    <!-- BOOK CONTAINER -->
+    <section class="book-wrapper" id="bookWrapper" aria-label="Interactive Portfolio Book">
+      <!-- ==================== COVER VIEW ==================== -->
+      <article class="book-cover-view" id="bookCoverView">
+        <div class="book-cover">
+          <div class="cover-spine" aria-hidden="true"></div>
+          <div class="cover-border">
+            <p class="cover-kicker">CURRICULUM VITAE &amp; PORTFOLIO</p>
+
+            <h1 class="cover-title">As Mikael has Written</h1>
+
+            <div class="cover-portrait-frame">
+              <img
+                src="assets/mikael-portrait.jpg"
+                alt="Portrait of Mikael Ari Wibisono"
+                class="cover-portrait"
+                id="coverPortrait"
+                onerror="this.style.display='none'; document.getElementById('portraitFallback').style.display='flex';"
+              />
+              <div class="portrait-fallback" id="portraitFallback" style="display: none;">
+                <span class="fallback-initials">MAW</span>
+                <span class="fallback-hint">Add assets/mikael-portrait.jpg</span>
+              </div>
+            </div>
+
+            <div class="cover-author-block">
+              <p class="cover-author">Mikael Ari Wibisono</p>
+              <p class="cover-roles">
+                Professional Translator &bull; English Language Educator &bull; Research Specialist
+              </p>
+            </div>
+
+            <button type="button" class="open-book-btn" id="btnOpenBook">
+              <span>Open the Book</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M5 12H19M19 12L13 6M19 12L13 18"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
+          <div class="cover-page-edges" aria-hidden="true"></div>
+        </div>
+      </article>
+
+      <!-- ==================== OPEN BOOK SPREAD VIEW ==================== -->
+      <article class="open-book-view" id="openBookView" hidden>
+        <div class="book-spread" id="bookSpread">
+          <div class="book-gutter" aria-hidden="true"></div>
+
+          <!-- LEFT PAGE -->
+          <div class="book-page book-page--left" id="leftPage">
+            <div class="page-inner" id="leftPageContent"></div>
+            <footer class="page-footer">
+              <span class="page-label" id="leftPageLabel"></span>
+              <span class="page-number" id="leftPageNumber"></span>
+            </footer>
+          </div>
+
+          <!-- RIGHT PAGE -->
+          <div class="book-page book-page--right" id="rightPage">
+            <div class="page-inner" id="rightPageContent"></div>
+            <footer class="page-footer">
+              <span class="page-label" id="rightPageLabel"></span>
+              <span class="page-number" id="rightPageNumber"></span>
+            </footer>
+          </div>
+        </div>
+
+        <!-- Bottom Page Navigation -->
+        <nav class="spread-nav" aria-label="Book page navigation">
+          <button type="button" class="nav-btn" id="btnPrevSpread">
+            &larr; Previous Page
+          </button>
+
+          <div class="chapter-dots" id="chapterDots" role="tablist" aria-label="Book sections">
+            <!-- Populated by JS -->
+          </div>
+
+          <button type="button" class="nav-btn" id="btnNextSpread">
+            Next Page &rarr;
+          </button>
+        </nav>
+      </article>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
